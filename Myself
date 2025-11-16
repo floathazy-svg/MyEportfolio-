@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Portfolio | Welcome</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f3f3f3; }
+        header { background: #0b6677; color: white; padding: 30px; text-align: center; }
+        nav { background: #094e5a; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        section { background: white; margin: 20px auto; padding: 20px; width: 90%; max-width: 900px; border-radius: 10px; }
+        h2 { color: #0b6677; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My E-Portfolio</h1>
+        <p>By: [Your Name]</p>
+    </header><nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="academics.html">Academics</a>
+    <a href="reflections.html">Reflections</a>
+</nav>
+
+<section>
+    <h2>Welcome</h2>
+    <p>Welcome to my multi-page e-portfolio! Explore each section to see my academic works, experiences, and reflections.</p>
+</section>
+
+</body>
+</html>
